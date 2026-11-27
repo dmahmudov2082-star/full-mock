@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Academic Full Mock Test 1</title>
+<link rel="stylesheet" href="css/stile.css">
+</head>
+<body>
+<header>
+  <div><h1>REJAPOV STUDY</h1>
+  <p>IELTS Academic &middot; Full Mock Test 1</p></div>
+  <label class="language-picker"><span class="sr-only">Til</span><select id="languageSelect" aria-label="Til"><option value="uz">O&#39;zbekcha</option><option value="en">English</option></select></label>
+  <button class="theme-toggle" id="themeToggle" type="button" onclick="toggleTheme()" aria-label="Tun rejimini yoqish" title="Tun rejimini yoqish" aria-pressed="false"><span aria-hidden="true">&#127769;</span><span class="theme-label">Tun rejimi</span></button>
+</header>
+<main>
+<section class="card">
+  <span class="pill">FULL MOCK PRACTICE</span>
+  <h2>Imtihon sozlamalari</h2>
+  <div class="row">
+    <label>IELTS turi<br><select id="mode"><option value="academic">Academic</option><option value="general">General Training</option></select></label>
+    <label>Bo‘lim<br><select id="section"><option value="Listening">Listening · 40 savol · 30 min</option><option value="Reading">Reading · 40 savol · 60 min</option><option value="Writing">Writing · 2 topshiriq · 60 min</option><option value="Speaking">Speaking · 14 savol · 11–14 min</option></select></label>
+    <label>Vaqt<br><select id="duration"><option value="full">To‘liq vaqt</option><option value="practice">5 daqiqalik demo</option></select></label>
+  </div>
+  <div class="row">
+    <button class="primary" id="start">Testni boshlash</button>
+    <button id="reset" type="button">Qayta boshlash</button>
+    <span class="pill" id="clock">30:00</span>
+  </div>
+  <p class="muted" id="modeNote">Savollar tanlangan bo‘lim bo‘yicha tartiblangan.</p>
+</section>
+<section class="card" id="testCard" hidden>
+  <div class="row justify-between"><h2 id="heading">Listening · Academic</h2><span class="pill" id="counter"></span></div>
+  <div id="progress"><div id="bar"></div></div>
+  <p class="muted" id="instructions"></p>
+  <div id="passage" class="passage" hidden></div>
+  <h3 id="question"></h3>
+  <div id="answerArea"></div>
+  <div id="selfAssessment" class="self-assessment" hidden></div>
+  <div id="recordingPanel" class="recording-panel" hidden>
+    <div><strong>Speaking audio yozuvi</strong><p class="muted">Yozuv qurilmangizda qoladi va hech qayerga yuborilmaydi.</p></div>
+    <div class="row"><button id="recordButton" type="button">● Yozishni boshlash</button><button id="stopRecordButton" type="button" disabled>Yozishni to‘xtatish</button></div>
+    <p id="recordingStatus" class="muted"></p>
+    <audio id="recordingPlayback" controls hidden></audio>
+  </div>
+  <div class="row mt-18">
+    <button id="prev">← Oldingi savol</button>
+    <button class="primary" id="next">Savolni boshlash</button>
+    <button id="submit" hidden>Natijalarni ko‘rish</button>
+    <button id="speakQuestion" type="button">Savolni eshitish 🔊</button>
+  </div>
+  <audio id="listeningAudio" preload="none" hidden></audio>
+  <p id="audioStatus" class="muted"></p>
+</section>
+<section class="card" id="resultCard" hidden>
+  <div class="result-card-heading">
+    <div><span class="result-eyebrow">IELTS MOCK · YAKUNIY TAHLIL</span><h2>Test natijalari</h2><p class="muted">Javoblar, aniqlik va savollarga sarflangan vaqt.</p></div>
+    <button class="primary print-results" onclick="window.print()">Chop etish / PDF</button>
+  </div>
+  <div id="feedback"></div>
+</section>
+</main>
+<footer>Independent practice tool · Rasmiy IELTS mahsuloti emas</footer>
+<script src="data.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
