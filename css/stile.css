@@ -3,7 +3,12 @@
 body{margin:0;background:var(--bg);font:16px Arial,sans-serif;color:#172033}
 header{background:var(--navy);color:white;padding:25px max(5%,calc((100% - 1050px)/2))}
 header h1{margin:0 0 8px}
+.brand-name{margin:0 0 8px;color:white;font-size:30px;font-weight:700;line-height:1.15}
 header p{color:#cbd5e1;margin:0}
+.seo-intro h1{margin:14px 0 10px;font-size:clamp(25px,4vw,34px);line-height:1.2;color:#172554}
+.seo-intro h2{margin:20px 0 8px;font-size:20px;color:#172554}
+.seo-intro p{line-height:1.65;max-width:78ch}
+:root[data-theme="dark"] .seo-intro h1,:root[data-theme="dark"] .seo-intro h2{color:#e7edf7}
 main{max-width:1050px;margin:24px auto;padding:0 16px}
 .card{background:white;border:1px solid #e1e7f0;border-radius:16px;padding:22px;margin-bottom:18px}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
